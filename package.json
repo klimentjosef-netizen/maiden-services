@@ -1,0 +1,10 @@
+{
+  "name": "maiden-services",
+  "version": "1.0.0",
+  "description": "Maiden Services - Účetní a finanční služby",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}
